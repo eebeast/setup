@@ -63,3 +63,10 @@ Edit `Brewfile` to add or remove packages, then run:
 ```bash
 brew bundle install
 ```
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `Brewfile` | Homebrew package configuration |
+| `setup.sh` | Source code |
